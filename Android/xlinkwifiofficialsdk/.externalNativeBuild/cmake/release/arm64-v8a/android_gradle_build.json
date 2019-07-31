@@ -1,0 +1,41 @@
+
+{
+	"buildFiles" : 
+	[
+		"/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/CMakeLists.txt"
+	],
+	"cFileExtensions" : [ "c" ],
+	"cleanCommands" : 
+	[
+		"/Users/chenjiahui/Library/Android/sdk/cmake/3.6.4111459/bin/cmake --build /Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a --target clean"
+	],
+	"libraries" : 
+	{
+		"xlinkdtsl-Release-arm64-v8a" : 
+		{
+			"abi" : "arm64-v8a",
+			"artifactName" : "xlinkdtsl",
+			"buildCommand" : "/Users/chenjiahui/Library/Android/sdk/cmake/3.6.4111459/bin/cmake --build /Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a --target xlinkdtsl",
+			"buildType" : "release",
+			"files" : 
+			[
+				
+				{
+					"flags" : "  --target=aarch64-none-linux-android21 --gcc-toolchain=/Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64 -Dxlinkdtsl_EXPORTS  --sysroot /Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -fno-addrsig -Wa,--noexecstack -Wformat -Werror=format-security  -O2 -DNDEBUG  -fPIC      -c ",
+					"src" : "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/src/main/jni/XlinkDTSLUtils.c",
+					"workingDirectory" : "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a"
+				}
+			],
+			"output" : "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/build/intermediates/cmake/release/obj/arm64-v8a/libxlinkdtsl.so",
+			"toolchain" : "9431635582778790162"
+		}
+	},
+	"toolchains" : 
+	{
+		"9431635582778790162" : 
+		{
+			"cCompilerExecutable" : "/Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang",
+			"cppCompilerExecutable" : "/Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++"
+		}
+	}
+}

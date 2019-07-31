@@ -1,0 +1,3 @@
+/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a/CMakeFiles/xlinkdtsl.dir

@@ -1,0 +1,16 @@
+{
+  "buildFiles": [
+    "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/CMakeLists.txt"
+  ],
+  "cleanCommands": [
+    "/Users/chenjiahui/Library/Android/sdk/cmake/3.6.4111459/bin/cmake --build /Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a --target clean"
+  ],
+  "libraries": {
+    "xlinkdtsl-Release-arm64-v8a": {
+      "artifactName": "xlinkdtsl",
+      "buildCommand": "/Users/chenjiahui/Library/Android/sdk/cmake/3.6.4111459/bin/cmake --build /Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/release/arm64-v8a --target xlinkdtsl",
+      "abi": "arm64-v8a",
+      "output": "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/build/intermediates/cmake/release/obj/arm64-v8a/libxlinkdtsl.so"
+    }
+  }
+}

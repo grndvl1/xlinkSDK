@@ -1,0 +1,39 @@
+apply plugin: 'com.android.library'
+
+android {
+    compileSdkVersion 23
+    buildToolsVersion '28.0.2'
+
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 23
+
+        ndk {
+            moduleName "xlinkdtsl"
+            ldLibs "log", "z", "m" //添加系统库
+            //abiFilters "armeabi", "armeabi-v7a", "x86"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+        }
+        sourceSets {
+            main {
+                jni.srcDirs = ['src/main/jni']
+            }
+        }
+        debug {
+            jniDebuggable false
+        }
+    }
+    lintOptions {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation 'com.android.support:support-v4:26.0.0'
+}

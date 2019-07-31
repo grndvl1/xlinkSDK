@@ -1,0 +1,41 @@
+
+{
+	"buildFiles" : 
+	[
+		"/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/CMakeLists.txt"
+	],
+	"cFileExtensions" : [ "c" ],
+	"cleanCommands" : 
+	[
+		"/Users/chenjiahui/Library/Android/sdk/cmake/3.6.4111459/bin/cmake --build /Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/sourceSets/armeabi-v7a --target clean"
+	],
+	"libraries" : 
+	{
+		"xlinkdtsl-Release-armeabi-v7a" : 
+		{
+			"abi" : "armeabi-v7a",
+			"artifactName" : "xlinkdtsl",
+			"buildCommand" : "/Users/chenjiahui/Library/Android/sdk/cmake/3.6.4111459/bin/cmake --build /Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/sourceSets/armeabi-v7a --target xlinkdtsl",
+			"buildType" : "release",
+			"files" : 
+			[
+				
+				{
+					"flags" : "  --target=armv7-none-linux-androideabi21 --gcc-toolchain=/Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64 -Dxlinkdtsl_EXPORTS  --sysroot /Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mfpu=vfpv3-d16 -fno-addrsig -mthumb -Wa,--noexecstack -Wformat -Werror=format-security  -Oz -DNDEBUG  -fPIC      -c ",
+					"src" : "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/src/main/jni/XlinkDTSLUtils.c",
+					"workingDirectory" : "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/.externalNativeBuild/cmake/sourceSets/armeabi-v7a"
+				}
+			],
+			"output" : "/Users/chenjiahui/WorkSpace/work/CbyGE/xlinkwifiofficialsdk/build/intermediates/cmake/sourceSets/obj/armeabi-v7a/libxlinkdtsl.so",
+			"toolchain" : "9431635582778790162"
+		}
+	},
+	"toolchains" : 
+	{
+		"9431635582778790162" : 
+		{
+			"cCompilerExecutable" : "/Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang",
+			"cppCompilerExecutable" : "/Users/chenjiahui/Library/Android/sdk/ndk-bundle/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++"
+		}
+	}
+}
